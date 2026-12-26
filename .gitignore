@@ -77,3 +77,8 @@ uv.lock
 
 # nanoMuse Cloud relay runtime data
 cloud/data/
+
+# This mirror intentionally omits upstream CI workflows:
+# the publishing token lacks the GitHub `workflow` scope. Add them back
+# with a token that has it, or copy them from upstream manually.
+.github/workflows/
