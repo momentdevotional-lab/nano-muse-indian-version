@@ -1,0 +1,3 @@
+# Upstream nanoMuse pulls android/deps/proot and android/deps/ish-arm64 as
+# git submodules. This mirror strips the submodule references (the source
+# shipped pre-fetched, so the directories are tracked as plain files).
